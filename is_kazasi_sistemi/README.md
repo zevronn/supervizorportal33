@@ -1,0 +1,1 @@
+# İş Kazası Sistemi\n\n`npm install` ve `npm run dev` ile çalıştırın.
